@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:tymurbogach@gmail.com"><img src="https://img.shields.io/badge/OPEN_TO_WORK-full--stack_·_backend-00e6a5?style=for-the-badge&labelColor=0b1016&color=00e6a5" alt="open to work"></a>
+  <a href="mailto:tymurbogach@gmail.com"><img src="https://img.shields.io/badge/OPEN_TO_WORK-full--stack_·_developer-00e6a5?style=for-the-badge&labelColor=0b1016&color=00e6a5" alt="open to work"></a>
   <img src="https://img.shields.io/badge/Orihuela_·_Alicante_·_ES-0b1016?style=for-the-badge" alt="Orihuela, Alicante, Spain">
 </p>
 
