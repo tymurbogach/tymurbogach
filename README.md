@@ -21,10 +21,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/terminal.svg" alt="whoami: Tymur Bogach, software engineer. Stack: Laravel, Angular, Astro, Python, Docker. Open to opportunities." width="720">
-</p>
-
-<p align="center">
   <img src="assets/stats.svg" alt="GitHub activity over the last 12 months: contributions, commits, public repositories, stars and most used languages." width="720">
 </p>
 
