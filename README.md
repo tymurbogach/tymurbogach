@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg" alt="GitHub activity over the last 12 months: contributions, commits, public repositories, stars and most used languages." width="760">
+  <img src="assets/stats.svg" alt="GitHub activity over the last 12 months: contributions, commits, public repositories, stars and most used languages." width="920">
 </p>
 
 ## About
