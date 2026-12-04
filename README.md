@@ -2,7 +2,7 @@
   <a href="https://nastymur.com">
     <picture>
       <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-      <img src="assets/banner.png" alt="Tymur Bogach · Software Engineering" width="100%">
+      <img src="assets/banner.png" alt="Tymur Bogach · Software Engineering" width="860">
     </picture>
   </a>
 </p>
@@ -22,6 +22,10 @@
 
 <p align="center">
   <img src="assets/terminal.svg" alt="whoami: Tymur Bogach, software engineer. Stack: Laravel, Angular, Astro, Python, Docker. Open to opportunities." width="720">
+</p>
+
+<p align="center">
+  <img src="assets/stats.svg" alt="GitHub activity over the last 12 months: contributions, commits, public repositories, stars and most used languages." width="720">
 </p>
 
 ## About
