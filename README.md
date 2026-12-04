@@ -15,10 +15,6 @@
   <a href="mailto:tymurbogach@gmail.com"><b>Email</b></a>
 </p>
 
-<p align="center">
-  <img src="assets/stats.svg" alt="GitHub activity over the last 12 months: contributions, commits, public repositories, stars and most used languages." width="920">
-</p>
-
 ## About
 
 I spent more than ten years fixing and repainting vehicles by hand. Now I build software with the same habits:
@@ -30,6 +26,10 @@ from the database schema to the container in production, and I run the infrastru
 - **Tools:** Linux desktop widgets and themes for [Omarchy](https://omarchy.org) (QML, Bash, Python).
 - **Languages:** Russian · Ukrainian (native) · Spanish (fluent) · English (intermediate).
 - **Education:** CFGS Web Application Development (2023–2025) · Certified Scrum Developer (2026).
+
+<p align="center">
+  <img src="assets/stats.svg" alt="GitHub activity over the last 12 months: contributions, commits, public repositories, stars and most used languages." width="920">
+</p>
 
 ## Featured projects
 
