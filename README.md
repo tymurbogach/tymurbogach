@@ -2,7 +2,7 @@
   <a href="https://nastymur.com">
     <picture>
       <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-      <img src="assets/banner.png" alt="Tymur Bogach · Software Engineering" width="860">
+      <img src="assets/banner.png" alt="Tymur Bogach · Software Engineering" width="700">
     </picture>
   </a>
 </p>
