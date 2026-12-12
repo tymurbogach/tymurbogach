@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"><title>Tymur Bogach</title><rect width="1024" height="1024" fill="#1C120A"/><g transform="translate(511.84 511.84) scale(0.8333) translate(-511.84 -511.84)" fill="none" stroke="#00D7FF" stroke-linecap="butt" stroke-linejoin="miter"><path d="M143.315 156.111H867.569V655.155" stroke-width="25.592"/><path d="M268.716 250.802V470.893" stroke-width="35.8288"/><path d="M143.315 268.716H394.117" stroke-width="35.8288"/><path d="M261.038 552.787V762.642H655.155" stroke-width="20.4736"/><path d="M476.011 261.039H762.642V470.893" stroke-width="20.4736"/><path d="M754.964 552.787V754.964H862.45" stroke-width="35.8288"/><path d="M862.45 737.05V862.451H737.05" stroke-width="35.8288"/><path d="M655.155 867.569H156.111V368.525" stroke-width="25.592"/></g></svg>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1023.68 0H0V1023.68H1023.68V0Z" fill="#1C120A"/>
+<path d="M204.75 215.411H808.27V631.264" stroke-width="21.3258" stroke="#00D7FF"/>
+<path d="M309.247 294.317V477.719" stroke-width="29.8561" stroke="#00D7FF"/>
+<path d="M204.75 309.245H413.743" stroke-width="29.8561" stroke="#00D7FF"/>
+<path d="M302.849 545.961V720.833H631.266" stroke-width="17.0607" stroke="#00D7FF"/>
+<path d="M481.986 302.847H720.835V477.719" stroke-width="17.0607" stroke="#00D7FF"/>
+<path d="M714.437 545.961V714.435H804.005" stroke-width="29.8561" stroke="#00D7FF"/>
+<path d="M804.005 699.507V804.004H699.509" stroke-width="29.8561" stroke="#00D7FF"/>
+<path d="M631.266 808.269H215.413V392.416" stroke-width="21.3258" stroke="#00D7FF"/>
+</svg>
